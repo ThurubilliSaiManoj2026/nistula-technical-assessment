@@ -28,6 +28,8 @@ from src.property_context import get_property_context
 from src.confidence import compute_confidence
 from src.claude_client import get_claude_reply
 
+import utils.transport
+import utils.session
 # ── ENVIRONMENT & LOGGING SETUP ───────────────────────────────────────────────
 # Load .env before anything else so ANTHROPIC_API_KEY is available to all
 # modules that import at startup. This must be the first executable statement.
